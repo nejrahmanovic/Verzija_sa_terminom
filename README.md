@@ -1,0 +1,1 @@
+# Verzija_sa-terminom
